@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer & Laptop Specifications - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo">💻 SpecHub</h1>
+            <p class="logo-subtitle">Computer Specs Dashboard</p>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active">
+                <span class="nav-icon">📊</span>
+                <span class="nav-text">Dashboard</span>
+            </a>
+            <a href="#specifications" class="nav-item">
+                <span class="nav-icon">🔧</span>
+                <span class="nav-text">Specifications</span>
+            </a>
+            <a href="#inventory" class="nav-item">
+                <span class="nav-icon">📦</span>
+                <span class="nav-text">Inventory</span>
+            </a>
+            <a href="#reports" class="nav-item">
+                <span class="nav-icon">📈</span>
+                <span class="nav-text">Reports</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Dashboard Header -->
+        <header class="dashboard-header">
+            <h2>Dashboard Overview</h2>
+            <p class="header-subtitle">Computer & Laptop Specifications Management</p>
+        </header>
+
+        <!-- Statistics Cards -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <div class="stat-icon green">📦</div>
+                <div class="stat-info">
+                    <h3 class="stat-value">156</h3>
+                    <p class="stat-label">Total Available Items</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">💰</div>
+                <div class="stat-info">
+                    <h3 class="stat-value">₹42,500</h3>
+                    <p class="stat-label">Today's Sales</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon purple">👥</div>
+                <div class="stat-info">
+                    <h3 class="stat-value">89</h3>
+                    <p class="stat-label">Registered Families</p>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon red">⚠️</div>
+                <div class="stat-info">
+                    <h3 class="stat-value">12</h3>
+                    <p class="stat-label">Low Stock Items</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stock Status Table -->
+        <section class="table-section">
+            <h3 class="section-title">Quick Stock Status</h3>
+            <div class="table-container">
+                <table class="stock-table">
+                    <thead>
+                        <tr>
+                            <th>Item Name</th>
+                            <th>Category</th>
+                            <th>Current Stock</th>
+                            <th>Threshold</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Intel Core i7</td>
+                            <td>Processor</td>
+                            <td>45</td>
+                            <td>20</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>NVIDIA RTX 3060</td>
+                            <td>GPU</td>
+                            <td>8</td>
+                            <td>15</td>
+                            <td><span class="status-badge low-stock">Low Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>16GB DDR4 RAM</td>
+                            <td>RAM</td>
+                            <td>32</td>
+                            <td>25</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>1TB SSD</td>
+                            <td>Storage</td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td><span class="status-badge low-stock">Low Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>15.6" Full HD Display</td>
+                            <td>Display</td>
+                            <td>0</td>
+                            <td>5</td>
+                            <td><span class="status-badge out-stock">Out of Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>Windows 11 License</td>
+                            <td>Operating System</td>
+                            <td>28</td>
+                            <td>20</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>70Wh Battery</td>
+                            <td>Battery</td>
+                            <td>12</td>
+                            <td>15</td>
+                            <td><span class="status-badge low-stock">Low Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td>USB-C Hub</td>
+                            <td>Ports</td>
+                            <td>18</td>
+                            <td>10</td>
+                            <td><span class="status-badge in-stock">In Stock</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Specifications Section -->
+        <section id="specifications" class="specifications-section">
+            <h3 class="section-title">Computer & Laptop Specifications</h3>
+            <div class="specs-grid">
+                
+                <!-- Specification Card 1: Processor -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Processor" alt="Processor">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Processor (CPU)</h4>
+                        <div class="spec-details">
+                            <p><strong>Brand:</strong> Intel, AMD</p>
+                            <p><strong>Models:</strong> i3, i5, i7, i9 | Ryzen 3, 5, 7, 9</p>
+                            <p><strong>Clock Speed:</strong> 2.0–5.0 GHz</p>
+                            <p><strong>Cores:</strong> Dual, Quad, Hexa, Octa</p>
+                        </div>
+                        <div class="spec-price">₹1,500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 2: Graphics Card -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Graphics+Card" alt="Graphics Card">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Graphics Card (GPU)</h4>
+                        <div class="spec-details">
+                            <p><strong>Nvidia:</strong> GTX, RTX Series</p>
+                            <p><strong>AMD:</strong> Radeon Series</p>
+                            <p><strong>VRAM:</strong> 4GB / 6GB / 8GB</p>
+                            <p><strong>Performance:</strong> Entry to High-End</p>
+                        </div>
+                        <div class="spec-price">₹10,000</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 3: RAM -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=RAM+Memory" alt="RAM">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">RAM (Memory)</h4>
+                        <div class="spec-details">
+                            <p><strong>Capacity:</strong> 4GB / 8GB / 16GB / 32GB / 64GB</p>
+                            <p><strong>Type:</strong> DDR4 / DDR5</p>
+                            <p><strong>Speed:</strong> 2400 / 3200 / 3600 MHz</p>
+                            <p><strong>Form Factor:</strong> SODIMM / DIMM</p>
+                        </div>
+                        <div class="spec-price">₹3,400</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 4: Storage -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Storage" alt="Storage">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Storage</h4>
+                        <div class="spec-details">
+                            <p><strong>Type:</strong> HDD / SSD / NVMe</p>
+                            <p><strong>Capacity:</strong> 500GB / 1TB / 2TB / 4TB</p>
+                            <p><strong>Speed:</strong> Up to 7000 MB/s (NVMe)</p>
+                            <p><strong>Interface:</strong> SATA / PCIe</p>
+                        </div>
+                        <div class="spec-price">₹1,500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 5: Display -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Display" alt="Display">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Display (Laptop)</h4>
+                        <div class="spec-details">
+                            <p><strong>Size:</strong> 13.3", 15.6", 17.3"</p>
+                            <p><strong>Resolution:</strong> HD / Full HD / 4K</p>
+                            <p><strong>Panel Type:</strong> IPS / OLED / LED</p>
+                            <p><strong>Refresh Rate:</strong> 60Hz / 120Hz / 144Hz</p>
+                        </div>
+                        <div class="spec-price">₹5,000</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 6: Operating System -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Operating+System" alt="Operating System">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Operating System</h4>
+                        <div class="spec-details">
+                            <p><strong>Windows:</strong> Windows 10 / 11</p>
+                            <p><strong>Linux:</strong> Ubuntu, Fedora, etc.</p>
+                            <p><strong>macOS:</strong> Latest versions</p>
+                            <p><strong>License:</strong> OEM / Retail</p>
+                        </div>
+                        <div class="spec-price">₹1,800</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 7: Battery -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Battery" alt="Battery">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Battery</h4>
+                        <div class="spec-details">
+                            <p><strong>Capacity:</strong> 35Wh / 50Wh / 70Wh / 100Wh</p>
+                            <p><strong>Backup:</strong> 5–10 hours</p>
+                            <p><strong>Type:</strong> Lithium-ion</p>
+                            <p><strong>Charging:</strong> Fast Charge Support</p>
+                        </div>
+                        <div class="spec-price">₹1,300</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 8: Ports -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Ports" alt="Ports">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Ports</h4>
+                        <div class="spec-details">
+                            <p><strong>USB:</strong> USB 2.0 / 3.0 / USB-C</p>
+                            <p><strong>Video:</strong> HDMI / DisplayPort</p>
+                            <p><strong>Audio:</strong> 3.5mm Audio Jack</p>
+                            <p><strong>Network:</strong> Ethernet Port</p>
+                        </div>
+                        <div class="spec-price">₹500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 9: Connectivity -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Connectivity" alt="Connectivity">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Connectivity</h4>
+                        <div class="spec-details">
+                            <p><strong>Wi-Fi:</strong> Wi-Fi 5 / Wi-Fi 6</p>
+                            <p><strong>Bluetooth:</strong> 4.0 / 4.2 / 5.0</p>
+                            <p><strong>Standard:</strong> 802.11ac / 802.11ax</p>
+                            <p><strong>Range:</strong> Extended coverage</p>
+                        </div>
+                        <div class="spec-price">₹1,900</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 10: Keyboard & Trackpad -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Keyboard" alt="Keyboard">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Keyboard & Trackpad</h4>
+                        <div class="spec-details">
+                            <p><strong>Keyboard:</strong> Backlit / Standard</p>
+                            <p><strong>Trackpad:</strong> Precision trackpad</p>
+                            <p><strong>Layout:</strong> Full-size / Compact</p>
+                            <p><strong>Features:</strong> Multi-touch gestures</p>
+                        </div>
+                        <div class="spec-price">₹500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 11: Build & Design -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Build+Design" alt="Build & Design">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Build & Design</h4>
+                        <div class="spec-details">
+                            <p><strong>Material:</strong> Plastic / Aluminum / Carbon Fiber</p>
+                            <p><strong>Weight:</strong> 1–3 kg</p>
+                            <p><strong>Thickness:</strong> Ultra-thin to Standard</p>
+                            <p><strong>Finish:</strong> Matte / Glossy</p>
+                        </div>
+                        <div class="spec-price">₹500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 12: Webcam -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Webcam" alt="Webcam">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Webcam</h4>
+                        <div class="spec-details">
+                            <p><strong>Resolution:</strong> 720p / 1080p</p>
+                            <p><strong>Features:</strong> HD Video, Auto-focus</p>
+                            <p><strong>Privacy:</strong> Shutter / LED indicator</p>
+                            <p><strong>Location:</strong> Top bezel / Keyboard</p>
+                        </div>
+                        <div class="spec-price">₹800</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 13: Audio -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Audio" alt="Audio">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Audio</h4>
+                        <div class="spec-details">
+                            <p><strong>Speakers:</strong> Stereo / Dolby / DTS</p>
+                            <p><strong>Microphone:</strong> Noise-canceling mic</p>
+                            <p><strong>Quality:</strong> High-fidelity audio</p>
+                            <p><strong>Output:</strong> 3.5mm / USB-C</p>
+                        </div>
+                        <div class="spec-price">₹900</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 14: Cooling System -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Cooling" alt="Cooling System">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Cooling System</h4>
+                        <div class="spec-details">
+                            <p><strong>Type:</strong> Air cooling / Liquid AIO</p>
+                            <p><strong>Fans:</strong> Single / Dual / Triple</p>
+                            <p><strong>Performance:</strong> Efficient heat dissipation</p>
+                            <p><strong>Noise:</strong> Quiet operation</p>
+                        </div>
+                        <div class="spec-price">₹750</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 15: Optical Drive -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Optical+Drive" alt="Optical Drive">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Optical Drive</h4>
+                        <div class="spec-details">
+                            <p><strong>Type:</strong> DVD / Blu-ray</p>
+                            <p><strong>Read/Write:</strong> Read & Write support</p>
+                            <p><strong>Speed:</strong> 24x DVD, 12x Blu-ray</p>
+                            <p><strong>Form Factor:</strong> Slim / Standard</p>
+                        </div>
+                        <div class="spec-price">₹500</div>
+                    </div>
+                </div>
+
+                <!-- Specification Card 16: Additional Features -->
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="https://via.placeholder.com/300x200/1a1a2e/ffffff?text=Features" alt="Additional Features">
+                    </div>
+                    <div class="spec-content">
+                        <h4 class="spec-title">Additional Features</h4>
+                        <div class="spec-details">
+                            <p><strong>Security:</strong> Fingerprint reader</p>
+                            <p><strong>Display:</strong> Touchscreen support</p>
+                            <p><strong>Lighting:</strong> RGB lighting</p>
+                            <p><strong>VR:</strong> VR-ready certification</p>
+                        </div>
+                        <div class="spec-price">₹1,500</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
